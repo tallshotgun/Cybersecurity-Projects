@@ -1,10 +1,23 @@
 # Cybersecurity-Projects
 ---
 
+## [Minor Project: Vulnerability Assessment & Infrastructure Scanning](Minor-Project/Minor%20project.pdf)
+
+### Overview
+Automated vulnerability scanning and assessment of network infrastructure using professional-grade security scanners.
+
+### Key Components
+* **Infrastructure Scanning:** Utilization of **OpenVAS** to identify system-level weaknesses.
+* **Vulnerability Enumeration:** Comprehensive CSV-based tracking of identified CVEs.
+* **Risk Assessment:** Categorization of findings based on technical impact and remediation urgency.
+* **Tools:** OpenVAS, Kali Linux, Metasploitab-2 Linux
+
+---
+
 ## [Major Project: Advanced Web Application Security Audit](Major-Project/Major%20Project.pdf)
 
 ### Overview
-A deep-dive security audit of the **OWASP Juice Shop** platform. The audit focuses on identifying authentication/authorization flaws, mapping API-centric architectures, and testing complex business logic vulnerabilities.
+A deep-dive security audit of the **OWASP Juice Shop** platform. The audit focuses on identifying authentication/authorization flaws, mapping application architecture, and testing business logic vulnerabilities.
 
 ### Key Vulnerabilities Identified
 | ID | Vulnerability Name | OWASP Category | Severity |
@@ -18,36 +31,12 @@ A deep-dive security audit of the **OWASP Juice Shop** platform. The audit focus
 | 10 | Negative Value Transaction | Insecure Design | **High/Critical** |
 
 ### Core Techniques & Tools
-* **Tools:** Burp Suite, Kali Linux
+* **Tools:** Burp Suite, Kali Linux, OWASP Juice Shop
 * **Methodology:** Grey-Box Penetration Testing
-* **Focus:** REST API Security, JWT manipulation, and Business Flow bypasses.
+* **Focus:** REST API Security and Business Flow bypasses.
+
 
 ---
-
-## [Minor Project: Vulnerability Assessment & Infrastructure Scanning](Minor-Project/Minor%20project.pdf)
-
-### Overview
-Automated vulnerability scanning and assessment of network infrastructure using professional-grade security scanners.
-
-### Key Components
-* **Infrastructure Scanning:** Utilization of **Greenbone Vulnerability Management (GVM/OpenVAS)** to identify system-level weaknesses.
-* **Vulnerability Enumeration:** Comprehensive CSV-based tracking of identified CVEs.
-* **Risk Assessment:** Categorization of findings based on technical impact and remediation urgency.
-
----
-
-## Technical Skills Demonstrated
-* **Web Security Testing:** XSS, SQLi, IDOR, and SSRF exploitation.
-* **Automated Scanning:** Configuration and deployment of OpenVAS/GVM.
-* **Business Logic Analysis:** Identifying flaws in e-commerce workflows and transaction processing.
-* **Remediation Planning:** Providing detailed mitigation strategies including Parameterized Queries, CSP implementation, and Rate Limiting.
 
 ## Disclaimer
 All projects were conducted in controlled, local environments for educational and ethical hacking purposes.
-"""
-
-# Save the main README.md
-with open("README.md", "w") as f:
-    f.write(main_readme_content)
-
-print("Main repository README.md created successfully.")
