@@ -960,6 +960,22 @@
       "rating": 4,
       "createdAt": "2026-04-17T11:30:59.322Z",
       "updatedAt": "2026-04-17T11:30:59.322Z"
+    },
+    {
+      "UserId": 1,
+      "id": 121,
+      "comment": "0 star rating (***in@juice-sh.op)",
+      "rating": 0,
+      "createdAt": "2026-04-17T12:59:28.350Z",
+      "updatedAt": "2026-04-17T12:59:28.350Z"
+    },
+    {
+      "UserId": 1,
+      "id": 122,
+      "comment": "negative star rating (***in@juice-sh.op)",
+      "rating": -1,
+      "createdAt": "2026-04-17T13:08:00.231Z",
+      "updatedAt": "2026-04-17T13:08:00.231Z"
     }
   ]
 }
